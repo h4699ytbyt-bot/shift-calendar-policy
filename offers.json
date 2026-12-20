@@ -2,6 +2,7 @@
   "version": 1,
   "updatedAt": "2026-12-20",
   "fallbackWebUrl": "https://h4699ytbyt-bot.github.io/shift-calendar-policy/jobs.html",
+  "surveyEndpointUrl": "https://script.google.com/macros/s/AKfycby1mwa6KmoOfvsOZHdghIoGA9jhE46CsrpC1DuTVOte-cgB4x7I8VRsHSCVUqKILtOJMw/exec",
   "spotOffers": [
     {
       "id": "sharefull",
