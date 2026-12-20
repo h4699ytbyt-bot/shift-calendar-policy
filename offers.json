@@ -4,23 +4,6 @@
   "fallbackWebUrl": "https://h4699ytbyt-bot.github.io/shift-calendar-policy/jobs.html",
   "spotOffers": [
     {
-      "id": "timee",
-      "category": "spot",
-      "name": "タイミー（Timee）",
-      "badge": "人気No.1・即日振込",
-      "summary": "面接・履歴書なしですぐ働けるスキマバイトの定番。働いたその日に報酬の引き出し申請ができます。",
-      "highlights": [
-        "面接・履歴書なしですぐ応募",
-        "1日・数時間から空き日に働ける",
-        "働いた当日の振込申請に対応"
-      ],
-      "ctaLabel": "公式サイトで求人を見る",
-      "url": "",
-      "openViaWeb": false,
-      "accentColor": "#00897B",
-      "enabled": true
-    },
-    {
       "id": "sharefull",
       "category": "spot",
       "name": "シェアフル（Sharefull）",
@@ -29,7 +12,7 @@
       "highlights": [
         "オフィス・軽作業・飲食まで豊富",
         "1日単発〜短期まで探しやすい",
-        "タイミーと併用して空き日を埋めやすい"
+        "空き日に合わせてシフトを埋めやすい"
       ],
       "ctaLabel": "公式サイトで求人を見る",
       "url": "",
@@ -52,6 +35,23 @@
       "url": "",
       "openViaWeb": false,
       "accentColor": "#F57C00",
+      "enabled": true
+    },
+    {
+      "id": "timee",
+      "category": "spot",
+      "name": "タイミー（Timee）",
+      "badge": "人気No.1・即日振込",
+      "summary": "面接・履歴書なしですぐ働けるスキマバイトの定番。働いたその日に報酬の引き出し申請ができます。",
+      "highlights": [
+        "面接・履歴書なしですぐ応募",
+        "1日・数時間から空き日に働ける",
+        "働いた当日の振込申請に対応"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#00897B",
       "enabled": true
     }
   ],
