@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20",
+  "fallbackWebUrl": "https://h4699ytbyt-bot.github.io/shift-calendar-policy/jobs.html",
+  "spotOffers": [
+    {
+      "id": "timee",
+      "category": "spot",
+      "name": "タイミー（Timee）",
+      "badge": "人気No.1・即日振込",
+      "summary": "面接・履歴書なしですぐ働けるスキマバイトの定番。働いたその日に報酬の引き出し申請ができます。",
+      "highlights": [
+        "面接・履歴書なしですぐ応募",
+        "1日・数時間から空き日に働ける",
+        "働いた当日の振込申請に対応"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#00897B",
+      "enabled": true
+    },
+    {
+      "id": "sharefull",
+      "category": "spot",
+      "name": "シェアフル（Sharefull）",
+      "badge": "パーソル運営・幅広い職種",
+      "summary": "1日だけの単発から数日の短期まで幅広い求人が豊富。オフィスワークや軽作業、飲食などから選べます。",
+      "highlights": [
+        "オフィス・軽作業・飲食まで豊富",
+        "1日単発〜短期まで探しやすい",
+        "タイミーと併用して空き日を埋めやすい"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#1E88E5",
+      "enabled": true
+    },
+    {
+      "id": "spot_baitoru",
+      "category": "spot",
+      "name": "スポットバイトル",
+      "badge": "バイトル公式・単発特化",
+      "summary": "大手求人サービス「バイトル」の単発・スキマバイト向けサービス。初めて単発バイトに挑戦する方にも人気です。",
+      "highlights": [
+        "大手バイトル運営で安心感がある",
+        "単発から気に入った職場を探せる",
+        "コンビニ・飲食・イベントなど多数"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#F57C00",
+      "enabled": true
+    }
+  ],
+  "resortOffers": [
+    {
+      "id": "resort_main_1",
+      "category": "resort",
+      "name": "リゾートバイト（春休み・夏休み向け）",
+      "badge": "寮費・食費無料多数",
+      "summary": "温泉地・スキー場・海沿いホテルなどで住み込み勤務。生活費を抑えながら長期休みで一気に貯金したい学生に人気です。",
+      "highlights": [
+        "寮費・食費・光熱費無料の求人が豊富",
+        "1週間〜1ヶ月の春休み・夏休みに最適",
+        "全国の観光地・ホテル・レジャー施設"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#00ACC1",
+      "enabled": true
+    },
+    {
+      "id": "resort_main_2",
+      "category": "resort",
+      "name": "高時給リゾートバイト特集",
+      "badge": "短期集中で稼ぐ",
+      "summary": "高時給案件や友達同士での応募OK案件など、条件にこだわって探せる大手リゾートバイト専門サービスです。",
+      "highlights": [
+        "時給1,200円〜1,500円クラスが探しやすい",
+        "友達同士の応募・個室寮の絞り込み対応",
+        "交通費支給ありの求人が多数"
+      ],
+      "ctaLabel": "公式サイトで求人を見る",
+      "url": "",
+      "openViaWeb": false,
+      "accentColor": "#7B1FA2",
+      "enabled": true
+    }
+  ]
+}

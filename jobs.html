@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>おすすめ単発バイト・リゾートバイト特集（PR） - シフト管理</title>
+  <meta name="description" content="空き日に1日から働けるスキマバイト（タイミー・シェアフル・スポットバイトル）や、春休み・夏休み向けリゾートバイトのまとめページ。" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      background: #f5f8f8;
+      color: #1f2933;
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #00695c, #00897b);
+      color: #fff;
+      padding: 28px 16px 32px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 8px 0 6px;
+      font-size: 22px;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 600px;
+      font-size: 13px;
+      opacity: 0.92;
+    }
+    .pr-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.22);
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    main {
+      max-width: 780px;
+      margin: 20px auto 56px;
+      padding: 0 16px;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #e6efee;
+      padding: 5px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #335c57;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: #ffffff;
+      color: #00695c;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .offer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .offer-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      border-top: 4px solid #00897b;
+    }
+    .offer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .offer-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .badges {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .badge-pr {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+    }
+    .offer-summary {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #475569;
+    }
+    .highlights {
+      margin: 0 0 16px;
+      padding-left: 18px;
+      font-size: 13px;
+      color: #334155;
+    }
+    .cta-link {
+      display: block;
+      text-align: center;
+      padding: 12px 16px;
+      border-radius: 10px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .cta-disabled {
+      background: #cbd5e1 !important;
+      color: #475569;
+      pointer-events: none;
+    }
+    .notice {
+      margin-top: 20px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 12px;
+      color: #64748b;
+    }
+    footer {
+      text-align: center;
+      padding: 12px 16px 40px;
+      font-size: 13px;
+    }
+    footer a {
+      color: #00695c;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="pr-pill">PR・広告を含みます</span>
+    <h1>空き日・長期休み向け バイト探しガイド</h1>
+    <p>「シフトが減った」「目標金額まであと少し」「春休み・夏休みにまとめて稼ぎたい」方向けの外部求人サービス一覧です。</p>
+  </header>
+
+  <main>
+    <div class="tabs">
+      <button id="tab-spot" class="tab-btn active" onclick="switchTab('spot')">⚡ スキマ・単発バイト</button>
+      <button id="tab-resort" class="tab-btn" onclick="switchTab('resort')">🏝 リゾートバイト</button>
+    </div>
+
+    <div id="offer-list" class="offer-list">
+      <div class="offer-card">読み込み中...</div>
+    </div>
+
+    <div class="notice">
+      ※ 本ページには外部求人サービスへのプロモーション（アフィリエイトリンク）が含まれています。<br />
+      ※ 応募条件・給与・待遇の最新情報は、遷移先の各公式サイトにてご確認ください。
+    </div>
+  </main>
+
+  <footer>
+    <a href="./app.html">← シフト管理アプリ公式トップ</a>
+    <a href="./privacy.html">プライバシーポリシー</a>
+    <a href="./terms.html">利用規約</a>
+  </footer>
+
+  <script>
+    let offersData = null;
+    let currentTab = 'spot';
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.getElementById('tab-spot').classList.toggle('active', tab === 'spot');
+      document.getElementById('tab-resort').classList.toggle('active', tab === 'resort');
+      renderOffers();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderOffers() {
+      const container = document.getElementById('offer-list');
+      if (!offersData) return;
+      const list = (currentTab === 'spot' ? offersData.spotOffers : offersData.resortOffers) || [];
+      const enabled = list.filter(o => o.enabled !== false);
+      if (enabled.length === 0) {
+        container.innerHTML = '<div class="offer-card">現在掲載中のサービスはありません。</div>';
+        return;
+      }
+      container.innerHTML = enabled.map(o => {
+        const color = o.accentColor || '#00897B';
+        const hasUrl = typeof o.url === 'string' && /^https?:\/\//.test(o.url.trim());
+        const ctaHtml = hasUrl
+          ? `<a class="cta-link" style="background:${escapeHtml(color)}" href="${escapeHtml(o.url.trim())}" target="_blank" rel="noopener noreferrer sponsored">${escapeHtml(o.ctaLabel || '公式サイトで求人を見る')} ↗</a>`
+          : `<span class="cta-link cta-disabled">リンク準備中（ASP提携後に公開）</span>`;
+        const highlights = Array.isArray(o.highlights)
+          ? `<ul class="highlights">${o.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
+          : '';
+        return `
+          <article class="offer-card" id="${escapeHtml(o.id)}" style="border-top-color:${escapeHtml(color)}">
+            <div class="offer-head">
+              <h2 class="offer-title">${escapeHtml(o.name)}</h2>
+              <div class="badges">
+                ${o.badge ? `<span class="badge" style="background:${escapeHtml(color)}1A;color:${escapeHtml(color)}">${escapeHtml(o.badge)}</span>` : ''}
+                <span class="badge badge-pr">PR</span>
+              </div>
+            </div>
+            <p class="offer-summary">${escapeHtml(o.summary)}</p>
+            ${highlights}
+            ${ctaHtml}
+          </article>
+        `;
+      }).join('');
+    }
+
+    fetch('./offers.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        offersData = data;
+        if (window.location.hash === '#resort') {
+          switchTab('resort');
+        } else {
+          renderOffers();
+        }
+      })
+      .catch(() => {
+        document.getElementById('offer-list').innerHTML =
+          '<div class="offer-card">情報の読み込みに失敗しました。時間をおいて再度お試しください。</div>';
+      });
+  </script>
+</body>
+</html>
