@@ -205,21 +205,22 @@
         .replace(/"/g, '&quot;');
     }
 
+    function isReadyOffer(o) {
+      return o && o.enabled !== false && typeof o.url === 'string' && /^https?:\/\//.test(o.url.trim());
+    }
+
     function renderOffers() {
       const container = document.getElementById('offer-list');
       if (!offersData) return;
       const list = (currentTab === 'spot' ? offersData.spotOffers : offersData.resortOffers) || [];
-      const enabled = list.filter(o => o.enabled !== false);
-      if (enabled.length === 0) {
-        container.innerHTML = '<div class="offer-card">現在掲載中のサービスはありません。</div>';
+      const ready = list.filter(isReadyOffer);
+      if (ready.length === 0) {
+        container.innerHTML = '<div class="offer-card">現在ご案内できる案件を準備中です。公開までしばらくお待ちください。</div>';
         return;
       }
-      container.innerHTML = enabled.map(o => {
+      container.innerHTML = ready.map(o => {
         const color = o.accentColor || '#00897B';
-        const hasUrl = typeof o.url === 'string' && /^https?:\/\//.test(o.url.trim());
-        const ctaHtml = hasUrl
-          ? `<a class="cta-link" style="background:${escapeHtml(color)}" href="${escapeHtml(o.url.trim())}" target="_blank" rel="noopener noreferrer sponsored">${escapeHtml(o.ctaLabel || '公式サイトで求人を見る')} ↗</a>`
-          : `<span class="cta-link cta-disabled">リンク準備中（ASP提携後に公開）</span>`;
+        const ctaHtml = `<a class="cta-link" style="background:${escapeHtml(color)}" href="${escapeHtml(o.url.trim())}" target="_blank" rel="noopener noreferrer sponsored">${escapeHtml(o.ctaLabel || '公式サイトで求人を見る')} ↗</a>`;
         const highlights = Array.isArray(o.highlights)
           ? `<ul class="highlights">${o.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
           : '';
@@ -243,7 +244,9 @@
       .then(r => r.json())
       .then(data => {
         offersData = data;
-        if (window.location.hash === '#resort') {
+        const spotReady = (data.spotOffers || []).filter(isReadyOffer);
+        const resortReady = (data.resortOffers || []).filter(isReadyOffer);
+        if (window.location.hash === '#resort' || (spotReady.length === 0 && resortReady.length > 0)) {
           switchTab('resort');
         } else {
           renderOffers();
